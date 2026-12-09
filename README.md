@@ -31,12 +31,12 @@ Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Dat
 - **B.Tech in Computer Science Engineering (Data Science and Data Analytics)**, JECRC University, Jaipur *(Sep 2023 - Jun 2027)*
   Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, Machine Learning.
 
-**Certifications** ([Credential Records](https://drive.google.com/drive/folders/1BGppDso3elBRYYT-Tww8VfkVYhOgiH0h?usp=drive_link))
-- **Microsoft Certified: Azure Databricks Data Engineer Associate** - Microsoft *(Oct 2026)*
+**Certifications** ([All Verified Records](https://drive.google.com/drive/folders/1BGppDso3elBRYYT-Tww8VfkVYhOgiH0h?usp=drive_link))
+- **[Microsoft Certified: Azure Databricks Data Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/SnehaDixit-6336/1CFA2CB7358AE407?sharingId=FCBD43DBFB041B94)** - Microsoft *(Oct 2026 - Oct 2027 | ID: `1CFA2CB7358AE407`)*
 - **ServiceNow Certified Implementation Specialist - Data Foundations (CMDB & CSDM)** - ServiceNow *(Sep 2026)*
-- **Advanced Machine Learning** - Samatrix.io *(Jan 2026)*
-- **Data Analysis using Python** - Samatrix.io *(Sep 2024)*
-- **SQL Essential Training** - LinkedIn Learning *(Sep 2023)*
+- **[Google Cloud Computing Foundations Certificate](https://www.credly.com/badges/de00bd4c-b5f9-40b8-bfa5-f2403b9f1feb/linked_in_profile)** - Google Cloud Skills Boost *(Mar 2025)*
+- **[Advanced Machine Learning](https://verify.netcredential.com/roy8st3xd7)** & **[Neural Networks and Deep Learning](https://verify.netcredential.com/roy81kpZvr)** (+ 12 additional Samatrix Data Science, Python, R & Deep Learning credentials) - Samatrix Consulting Pvt. Ltd. *(2024 - 2026)*
+- **[SQL Essential Training](https://www.linkedin.com/learning/certificates/12de5cd3f2b10f7ad785e78a756fde160fe6df3c3a230a9b1e30ecdd9b5b06fe/)** - LinkedIn Learning *(Sep 2023)*
 
 ---
 
