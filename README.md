@@ -2,6 +2,8 @@
 
 Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Data Analytics`, JECRC University) building production-ready **AI / Computer Vision systems**, **Data & Statistical Pipelines**, and **Full-Stack TypeScript Applications**. **Microsoft Certified: Azure Databricks Data Engineer Associate** and **ServiceNow Certified Implementation Specialist (CMDB & CSDM)**.
 
+**Portfolio:** [sneha-dixit.vercel.app](https://sneha-dixit.vercel.app)
+
 ---
 
 ### Technical Skills
@@ -62,6 +64,7 @@ Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Dat
 
 ### Connect
 
+- **Portfolio:** [sneha-dixit.vercel.app](https://sneha-dixit.vercel.app)
 - **LinkedIn:** [linkedin.com/in/snehadixit4](https://www.linkedin.com/in/snehadixit4/)
 - **GitHub:** [github.com/Dixit-Sneha](https://github.com/Dixit-Sneha)
 - **Location:** Jaipur, Rajasthan, India
