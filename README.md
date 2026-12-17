@@ -57,6 +57,9 @@ Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Dat
 - **[Website A/B Testing for Conversion Optimization](https://github.com/Dixit-Sneha/A-B-Testing-for-Conversion-Optimization)**
   Experimentation package and CLI (`ab-test`) implementing Wald/Wilson confidence intervals, two-proportion Z-testing, `NormalIndPower` sample-size planning, Bayesian Beta-Binomial evaluation, and O'Brien-Fleming sequential boundaries.
 
+- **[IPL Team Performance Analysis](https://github.com/Dixit-Sneha/IPL_Team_Performance_Analysis)**
+  Statistical and sports analytics package (`ipl-analysis`) evaluating `1,243` Cricsheet IPL matches (`2008 - 2026`) across regulation innings scoring (`runs_off_bat + extras`), legal-ball run rates, franchise consistency, Mann-Whitney period tests, bootstrap confidence intervals, and OLS trend modeling.
+
 - **[Wed Invite - Interactive Digital Wedding Invitation](https://github.com/Dixit-Sneha/Wed-Invite)**
   Responsive event showcase built with Next.js 16, Tailwind CSS v4, Framer Motion, Lenis smooth scroll, `.ics` calendar export, validated and rate-limited RSVP API routes with honeypot spam filtering, and photo lightbox gallery.
 
