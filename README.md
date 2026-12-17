@@ -33,7 +33,8 @@ Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Dat
 
 **Certifications** ([All Verified Records](https://drive.google.com/drive/folders/1BGppDso3elBRYYT-Tww8VfkVYhOgiH0h?usp=drive_link))
 - **[Microsoft Certified: Azure Databricks Data Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/SnehaDixit-6336/1CFA2CB7358AE407?sharingId=FCBD43DBFB041B94)** - Microsoft *(Oct 2026 - Oct 2027 | ID: `1CFA2CB7358AE407`)*
-- **ServiceNow Certified Implementation Specialist - Data Foundations (CMDB & CSDM)** - ServiceNow *(Sep 2026)*
+- **[ServiceNow Certified Implementation Specialist - Data Foundations (CMDB and CSDM)](https://www.credly.com/badges/845cd0d5-49a8-4ed2-bc00-61a07be70bdb/linked_in_profile)** - ServiceNow *(Sep 2026 | ID: `845cd0d5-49a8-4ed2-bc00-61a07be70bdb`)*
+- **[ServiceNow Micro-Certification - CMDB Health](https://www.credly.com/badges/d6629623-d6e5-44ff-953e-8d557e35cfd0/linked_in_profile)** - ServiceNow *(Jul 2026)*
 - **[Google Cloud Computing Foundations Certificate](https://www.credly.com/badges/de00bd4c-b5f9-40b8-bfa5-f2403b9f1feb/linked_in_profile)** - Google Cloud Skills Boost *(Mar 2025)*
 - **[Advanced Machine Learning](https://verify.netcredential.com/roy8st3xd7)** & **[Neural Networks and Deep Learning](https://verify.netcredential.com/roy81kpZvr)** (+ 12 additional Samatrix Data Science, Python, R & Deep Learning credentials) - Samatrix Consulting Pvt. Ltd. *(2024 - 2026)*
 - **[SQL Essential Training](https://www.linkedin.com/learning/certificates/12de5cd3f2b10f7ad785e78a756fde160fe6df3c3a230a9b1e30ecdd9b5b06fe/)** - LinkedIn Learning *(Sep 2023)*
