@@ -60,6 +60,9 @@ Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Dat
 - **[IPL Team Performance Analysis](https://github.com/Dixit-Sneha/IPL_Team_Performance_Analysis)**
   Statistical and sports analytics package (`ipl-analysis`) evaluating `1,243` Cricsheet IPL matches (`2008 - 2026`) across regulation innings scoring (`runs_off_bat + extras`), legal-ball run rates, franchise consistency, Mann-Whitney period tests, bootstrap confidence intervals, and OLS trend modeling.
 
+- **[Call Center Operations Optimization](https://github.com/Dixit-Sneha/Call-Center-Operations-Optimization-using-simulation-based-analysis)**
+  Discrete-event `M/M/s` call center queueing simulation (`call-center-sim`) evaluating SLA attainment, 5-minute caller abandonment penalties, time-varying peak shift surges, and 30-day Monte Carlo staffing optimization.
+
 - **[Wed Invite - Interactive Digital Wedding Invitation](https://github.com/Dixit-Sneha/Wed-Invite)**
   Responsive event showcase built with Next.js 16, Tailwind CSS v4, Framer Motion, Lenis smooth scroll, `.ics` calendar export, validated and rate-limited RSVP API routes with honeypot spam filtering, and photo lightbox gallery.
 
