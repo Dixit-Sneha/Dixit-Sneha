@@ -9,7 +9,7 @@ Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Dat
 ### Technical Skills
 
 - **Languages:** Python, TypeScript, JavaScript, C/C++, SQL, R
-- **Data Engineering & Cloud:** Azure Databricks, Apache Spark (PySpark), Delta Lake, Pandas, NumPy, Power BI, ServiceNow (CMDB, CSDM)
+- **Data Engineering & Cloud:** Azure Databricks, Apache Spark (PySpark), Delta Lake, Power BI, ServiceNow (CMDB, CSDM)
 - **AI, ML & Statistics:** PyTorch, TensorFlow, Keras, Scikit-learn, Ultralytics YOLOv8 / YOLO11-Pose, ONNX Runtime, OpenCV, Pandas, NumPy, SciPy, Statsmodels, Lifelines, Matplotlib, Seaborn
 - **Web & Backend:** FastAPI, Next.js (App Router), React 19, Prisma ORM, NextAuth.js, SQLite, PostgreSQL, Pydantic, Zod, bcryptjs, Razorpay API
 - **Testing, Security & DevOps:** Pytest, Ruff, Bandit, ESLint, GitHub Actions CI, Docker, Argon2id, JWT, RBAC/SSRF/IDOR Hardening, Git
@@ -46,7 +46,7 @@ Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Dat
 - **[SiteGuard - Construction PPE & Spatial Safety Monitoring](https://github.com/Dixit-Sneha/SiteGuard-Construction-PPE-Detection)**
   Multi-camera real-time safety analytics platform built with FastAPI, YOLOv8 / YOLO11-Pose, ONNX Runtime, Hungarian bipartite tracking, 15-frame temporal smoothing (`100%` simulated drop-out false-alarm reduction), polygon danger zones, and Argon2id + JWT + RBAC/SSRF security controls (`87` automated tests).
 
-- **[CraveHub - Full-Stack Food Ordering Platform](https://github.com/Dixit-Sneha/Crave-Hub---Food-Ordering-Website)**
+- **[CraveHub - Full-Stack Food Ordering Platform](https://github.com/Dixit-Sneha/Crave-Hub---Food-Ordering-Website)** ([Live Demo](https://crave-hub-blond.vercel.app))
   Full-stack food ordering platform built with Next.js 16, React 19, TypeScript, Prisma ORM, NextAuth.js, and Razorpay integration featuring a slide-over `CartDrawer` preserved across login redirects, server-side MenuItem pricing, HMAC-SHA256 verification, responsive customer dashboards, transactional reviews, `/api/health`, Docker packaging, and `12` automated tests.
 
 - **[Portfolio Risk Assessment & 1-Day 95% VaR](https://github.com/Dixit-Sneha/Portfolio-Risk-Assessment-VaR)**
