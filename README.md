@@ -2,7 +2,7 @@
 
 Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Data Analytics`, JECRC University) building production-ready **AI / Computer Vision systems**, **Data & Statistical Pipelines**, and **Full-Stack TypeScript Applications**. **Microsoft Certified: Azure Databricks Data Engineer Associate** and **ServiceNow Certified Implementation Specialist (CMDB & CSDM)**.
 
-**Live Portfolio:** [sneha-dixit.vercel.app](https://sneha-dixit.vercel.app) · **ATS Resume (PDF):** [Sneha_Dixit_Resume.pdf](https://sneha-dixit.vercel.app/Sneha_Dixit_Resume.pdf)
+**Live Portfolio:** [sneha-dixit.vercel.app](https://sneha-dixit.vercel.app) · **Resume (PDF):** [Sneha_Dixit_Resume.pdf](https://sneha-dixit.vercel.app/Sneha_Dixit_Resume.pdf)
 
 ---
 
@@ -42,9 +42,6 @@ Computer Science and Engineering undergraduate (`B.Tech CSE - Data Science & Dat
 ---
 
 ### Featured Projects
-
-- **[Developer Portfolio & Case Studies (Live)](https://sneha-dixit.vercel.app)**
-  Responsive React, TypeScript, and Vite showcase featuring dedicated engineering case studies, synced Role Focus Lens (`Analytics & BI`, `Software Dev`, `AI & Vision`), `Ctrl+K` Command Palette, 1-page downloadable ATS Resume (`Sneha_Dixit_Resume.pdf`), and verified project figures.
 
 - **[SiteGuard - Construction PPE & Spatial Safety Monitoring](https://github.com/Dixit-Sneha/SiteGuard-Construction-PPE-Detection)**
   Multi-camera real-time safety analytics platform built with FastAPI, YOLOv8 / YOLO11-Pose, ONNX Runtime, Hungarian bipartite tracking, 15-frame temporal smoothing (`100%` simulated drop-out false-alarm reduction), polygon danger zones, and Argon2id + JWT + RBAC/SSRF security controls (`87` automated tests).
